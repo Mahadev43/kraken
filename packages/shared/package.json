@@ -1,0 +1,1 @@
+{"name":"@kraken/shared","version":"1.0.0","private":true,"type":"module","main":"dist/index.js","types":"dist/index.d.ts","scripts":{"build":"tsc -p tsconfig.json","check":"tsc --noEmit -p tsconfig.json"},"dependencies":{"zod":"^4.1.12"},"devDependencies":{"typescript":"^5.7.3"}}

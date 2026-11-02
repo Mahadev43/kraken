@@ -1,0 +1,11 @@
+--- tmp/orig/Kraken-upgraded/tool/src/tools/runners.ts	2026-11-02 00:00:00.000000000 +0000
++++ tool/src/tools/runners.ts	2026-11-02 05:37:16.503335540 +0000
+@@ -177,6 +191,8 @@
+   privilegedExecutor?: PrivilegedExecutionOptions['privilegedExecutor'] | undefined;
+   /** Injectable permission manager (tests). Defaults to the process-wide manager. */
+   permissionManager?: PermissionManager | undefined;
++  /** Injectable network detector (tests). Defaults to live detection; can never grant approval. */
++  networkDetector?: (() => NetworkDetectionResult | Promise<NetworkDetectionResult>) | undefined;
+ }
+ 
+ const SERVICE_NAME_REGEX = /^[a-zA-Z0-9_\-@.]+(\.service)?$/;
